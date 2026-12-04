@@ -30,3 +30,10 @@ The tattoo demo's temporary SQLite data can reset when its service restarts or r
 
 The older Cloudflare Worker named `schedappfe` is separate from the active Pages app
 and had no active routes during this audit.
+
+## Tattoo backend automatic deployment
+
+Render uses the connected GitHub provider for `Cameron8325/TattooAppointmentAppBE`,
+branch `main`, with **Auto-Deploy: On Commit**. The Render GitHub installation
+includes this repository and `SchedAppBE`. Public-repository cloning alone does
+not provide push-triggered deployments; keep the GitHub connection in place.
